@@ -18,7 +18,7 @@
       </feMerge>
     </filter>
   </defs>
-  <rect width="148" height="36" fill="#000000"/>
+  <rect width="148" height="36" fill="transparent"/>
   <rect x="4" y="4" width="140" height="28" rx="2" fill="url(#bfill)" stroke="url(#bstroke)" stroke-width="1.6" filter="url(#bglow)"/>
   <rect x="7.5" y="7.5" width="133" height="21" rx="1" fill="none" stroke="#ff6ec7" stroke-opacity="0.55" stroke-width="0.8"/>
   <!-- Corner sparkle dots -->
