@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER (Ref #1: Y2K Neon Pink Wireframe) -->
-<img src="./assets/hero.jpg" alt="Hello and Welcome — Afrah Saleem" width="100%" />
+<img src="./assets/hero.jpg" alt="Hello and Welcome — Afrah Saleem" width="70%" />
 
 <!-- RETRO WIREFRAME NAV BAR (Ref #1: Glowing Pixel Buttons) -->
 <p>
@@ -22,7 +22,7 @@
 </p>
 
 <!-- FORMULA DIVIDER (Ref #2: Neon Pink Laptop + Coffee = Code) -->
-<img src="./assets/formula.jpg" alt="Laptop + Coffee = Code" width="84%" />
+<img src="./assets/formula.jpg" alt="Laptop + Coffee = Code" width="64%" />
 
 </div>
 
@@ -35,8 +35,8 @@
 </div>
 
 <table>
-  <tr>
-    <td width="56%" valign="middle">
+<tr>
+<td width="56%" valign="middle">
 
 ```yaml
 # whoami.exe — afrah_saleem
@@ -59,11 +59,11 @@ principle  : "Code computes and enforces.
   Hey, I'm Afrah! 👋 I love building <strong>reliable, guardrailed LLM agents</strong> — turning real-world prompts and rules into tested, deterministic code wrapped in clean APIs. I also enjoy tinkering with full-stack apps and geospatial tools, and when I'm away from the keyboard I sometimes unwind with <strong>painting</strong>.
 </p>
 
-    </td>
-    <td width="44%" align="center" valign="middle">
-      <img src="./assets/about-crt.jpg" alt="Retro CRT coding desk running 10 REM AFRAH.DEV" width="100%" />
-    </td>
-  </tr>
+</td>
+<td width="44%" align="center" valign="middle">
+<img src="./assets/about-crt.jpg" alt="Retro CRT coding desk running 10 REM AFRAH.DEV" width="100%" />
+</td>
+</tr>
 </table>
 
 ---
@@ -137,13 +137,12 @@ principle  : "Code computes and enforces.
 <!-- ================= PROJECTS (Refs #5 & #6: Creation of Adam + PROJECT.EXE + Folder) ================= -->
 <a id="projects"></a>
 <div align="center">
-  <img src="./assets/projects-hands.jpg" alt="PROJECT.EXE — projects folder" width="100%" />
+  <img src="./assets/projects-hands.jpg" alt="PROJECT.EXE — projects folder" width="84%" />
   <p>
     <sub>
       <strong>🌐 LIVE SITES:</strong>&nbsp;&nbsp;
       <a href="https://99f48fbe.friday-7f0.pages.dev/">Friday (Namma Metro AI)</a> &nbsp;·&nbsp;
       <a href="https://expense-tracker-cifb.onrender.com">ExpenseTracker</a> &nbsp;·&nbsp;
-      <a href="https://shopsphere-frontend-qvsp.onrender.com/">ShopSphere</a> &nbsp;·&nbsp;
       <a href="https://studenthub-frontend-gi71.onrender.com">Student Management System</a>
     </sub>
   </p>
@@ -209,20 +208,10 @@ principle  : "Code computes and enforces.
   </tr>
 </table>
 
-### `▸ RESEARCH & FULL-STACK SHIPPED APPS`
+### `▸ FULL-STACK SHIPPED APPS`
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ SAFER — Emergency Relief</h3>
-      <sub><strong>Smart Allocation for Emergency Relief</strong> · <code>Python</code> <code>GAT</code> <code>MAPPO</code> <code>Federated Learning</code> <code>GIS</code></sub>
-      <br /><br />
-      <ul>
-        <li><strong>Graph Attention Network (GAT)</strong> demand forecasting paired with <strong>MAPPO</strong> multi-agent RL resource allocation across <strong>52 relief centers</strong></li>
-        <li>Integrated <strong>federated learning</strong>, fairness metrics &amp; an interactive <strong>GIS dashboard</strong></li>
-      </ul>
-      <img src="https://img.shields.io/badge/RESEARCH_HIGHLIGHT-3b0e40?style=flat-square&logo=pytorch&logoColor=ff6ec7" alt="Research" />
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/afrah-s/ExpenseTracker">💸 ExpenseTracker</a></h3>
       <sub><strong>Full-Stack Personal Finance App</strong> · <code>React</code> <code>TypeScript</code> <code>Express</code> <code>MongoDB</code></sub>
@@ -235,24 +224,14 @@ principle  : "Code computes and enforces.
       <a href="https://expense-tracker-cifb.onrender.com"><img src="https://img.shields.io/badge/LIVE_SITE-38bdf8?style=flat-square&logo=render&logoColor=000000" alt="Live Site" /></a>
       <br /><sub>🔗 <a href="https://expense-tracker-cifb.onrender.com">expense-tracker-cifb.onrender.com</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/afrah-s/ShopSphere">🛍️ ShopSphere</a></h3>
-      <sub><strong>Full-Stack E-Commerce Platform</strong> · <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></sub>
-      <br /><br />
-      End-to-end e-commerce web app featuring product browsing, cart workflows &amp; RESTful backend persistence deployed on Render.
-      <br /><br />
-      <a href="https://github.com/afrah-s/ShopSphere"><img src="https://img.shields.io/badge/VIEW_REPO-e879f9?style=flat-square&logo=github&logoColor=130216" alt="Repo" /></a>
-      <a href="https://shopsphere-frontend-qvsp.onrender.com/"><img src="https://img.shields.io/badge/LIVE_SITE-38bdf8?style=flat-square&logo=render&logoColor=000000" alt="Live Site" /></a>
-      <br /><sub>🔗 <a href="https://shopsphere-frontend-qvsp.onrender.com/">shopsphere-frontend-qvsp.onrender.com</a></sub>
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/afrah-s/Student-Management-System">🎓 Student Management System</a></h3>
       <sub><strong>Full-Stack Academic Portal</strong> · <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Tailwind</code></sub>
       <br /><br />
-      Clean full-stack CRUD portal combining a responsive React/Tailwind frontend with FastAPI and relational PostgreSQL storage.
-      <br /><br />
+      <ul>
+        <li>Clean full-stack CRUD portal with a responsive React/Tailwind frontend and FastAPI backend</li>
+        <li>Backed by relational PostgreSQL storage and deployed live on Render</li>
+      </ul>
       <a href="https://github.com/afrah-s/Student-Management-System"><img src="https://img.shields.io/badge/VIEW_REPO-ff6ec7?style=flat-square&logo=github&logoColor=130216" alt="Repo" /></a>
       <a href="https://studenthub-frontend-gi71.onrender.com"><img src="https://img.shields.io/badge/LIVE_SITE-38bdf8?style=flat-square&logo=render&logoColor=000000" alt="Live Site" /></a>
       <br /><sub>🔗 <a href="https://studenthub-frontend-gi71.onrender.com">studenthub-frontend-gi71.onrender.com</a></sub>
@@ -281,8 +260,8 @@ principle  : "Code computes and enforces.
 </div>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### `▸ EXPERIENCE & TRAINING`
 - **Full Stack Development Intern** — *Auspify Technologies*  
@@ -296,8 +275,8 @@ principle  : "Code computes and enforces.
 - **B.Tech in Computer Science & Engineering**  
   Alliance University, Bengaluru · `Expected 2028`
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### `▸ ACHIEVEMENTS`
 - 🏆 **Top 12% (#526 of 4,448)** — *HackerRank Orchestrate* (`Dec 2026`)
@@ -312,8 +291,8 @@ principle  : "Code computes and enforces.
 - **Secure Storage for Azure Files & Blob Storage** — *Microsoft Applied Skills*
 - **Google Crash Course on Python** &amp; **Foundations: Data, Data, Everywhere** — *Coursera*
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
