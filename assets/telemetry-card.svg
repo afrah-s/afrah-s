@@ -39,5 +39,5 @@
 
   <!-- Footer status -->
   <text x="44" y="270" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.2" fill="#A776AA">SELF-HOSTED SVG  •  ZERO EXTERNAL API FAILURES</text>
-  <text x="916" y="270" text-anchor="end" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.2" fill="#A776AA">UPDATED 2026-12-26  •  AUTO-SYNC: DAILY</text>
+  <text x="916" y="270" text-anchor="end" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.2" fill="#A776AA">UPDATED 2026-12-25  •  AUTO-SYNC: DAILY</text>
 </svg>
