@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="./assets/hero.jpg" alt="Hello and Welcome — Afrah Saleem" width="68%" />
+<!-- ANIMATED RETRO GAMING HERO BANNER -->
+<img src="./assets/hero.svg" alt="Hello and Welcome — I'm Afrah" width="92%" />
 
 <!-- RETRO WIREFRAME NAV BAR -->
 <p>
