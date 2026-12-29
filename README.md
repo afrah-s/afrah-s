@@ -60,6 +60,7 @@
   <p>
     <sub>
       <strong>🌐 LIVE SITES:</strong>&nbsp;&nbsp;
+      <a href="https://readbuddy-6li.pages.dev/">ReadBuddy</a> &nbsp;·&nbsp;
       <a href="https://99f48fbe.friday-7f0.pages.dev/">Friday</a> &nbsp;·&nbsp;
       <a href="https://expense-tracker-cifb.onrender.com">ExpenseTracker</a> &nbsp;·&nbsp;
       <a href="https://studenthub-frontend-gi71.onrender.com">Student Management System</a>
@@ -93,9 +94,10 @@
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/afrah-s/ReadBuddy">📖 ReadBuddy</a></strong><br />
-<sub>Book-page OCR, Kannada/Hindi explanations, audio &amp; quizzes <em>(Sarvam Hackathon)</em>.</sub><br />
+<sub>Immersive EN/KN/HI book-page OCR, mood-matched audio, voice recall &amp; proof-backed quizzes <em>(Sarvam Hackathon)</em>.</sub><br />
 <sub><code>FastAPI</code> <code>Next.js</code> <code>Sarvam AI</code></sub><br />
 <a href="https://github.com/afrah-s/ReadBuddy"><img src="https://img.shields.io/badge/REPO-e879f9?style=flat-square&logo=github&logoColor=130216" alt="Repo" /></a>
+<a href="https://readbuddy-6li.pages.dev/"><img src="https://img.shields.io/badge/LIVE-38bdf8?style=flat-square&logo=cloudflarepages&logoColor=000000" alt="Live" /></a>
 </td>
 </tr>
 <tr>
