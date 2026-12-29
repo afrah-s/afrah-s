@@ -125,8 +125,6 @@
 | Project | Stack | About |
 | :--- | :--- | :--- |
 | [**CrimeWatch AI**](https://github.com/afrah-s/crimewatch-ai) | `Python` `Streamlit` | Geospatial crime analytics &amp; risk-scoring prototype |
-| **Crowd Analytics** | `OpenCV` `YOLOv8` | Event crowd monitoring &amp; participant tracking |
-| **Curriculum &amp; Attendance** | `Smart India Hackathon` | Curriculum management &amp; attendance app contribution |
 
 </details>
 
