@@ -12,7 +12,7 @@
   <line x1="308" y1="28" x2="308" y2="86" stroke="#3b0e40" stroke-width="1"/>
 
   <text x="336" y="36" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#FF6EC7">TOP LANGUAGES</text>
-  <text x="838" y="36" text-anchor="end" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="8.8" fill="#A776AA">updated 2027-01-01</text>
+  <text x="838" y="36" text-anchor="end" font-family="'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace" font-size="8.8" fill="#A776AA">updated 2027-01-02</text>
 
   <g clip-path="url(#langClip)">
     <rect x="336.0" y="46" width="305.8" height="12" fill="#FF6EC7"/><rect x="641.8" y="46" width="142.9" height="12" fill="#38BDF8"/><rect x="784.7" y="46" width="31.9" height="12" fill="#E879F9"/><rect x="816.7" y="46" width="15.8" height="12" fill="#C084FC"/><rect x="832.4" y="46" width="5.6" height="12" fill="#A78BFA"/>
